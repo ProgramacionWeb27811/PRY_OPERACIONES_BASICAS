@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<htmles lang="es">
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Conversion Centigrados/Farenheit</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='./../node_modules/bootstrap/dist/css/bootstrap.min.css'>
+</head>
+<body>
+
+    <header>
+        <h1>CONVERSION DE TEMPERATURAS</h1>
+    </header>
+    <main class="container">
+        <div
+            class="row justify-content-center align-items-center g-2"
+        >
+            <div class="col-sm-3">
+                INGRESE SU TEMPERATURA EN GRADOS CENTIGRADOS:
+                <div class="form-floating mb-3">
+                    <input 
+                        type="number" 
+                        class="form-control" 
+                        id="txt_numero_c"
+                        placeholder="0.00" 
+                    >
+                    <label for="txt_numero_c">
+                        Ingrese SU °C:
+                    </label>
+                </div>
+                <div class="d-grid gap-2 mt-2">
+                    <button 
+                        type="button"
+                        id="btn_calcular"
+                        class="btn btn-primary"
+                    >
+                        Calcular el grado en Farenheit
+                    </button>
+                </div>
+                <h1 id="txt_resultado_1">°F: 0.00</h1>
+                <h1 id="txt_resultado_2">°C: 0.00</h1>
+            </div>
+            
+        </div>
+        
+    </main>
+    <footer>
+        c 2025 ESPE
+    </footer>
+
+    <script src='./../node_modules/bootstrap/dist/js/bootstrap.min.js'></script>
+    <script src="./../public/js/conversion_farenheit.js"></script>
+
+
+</body>
+</html>
